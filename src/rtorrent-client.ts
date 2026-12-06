@@ -79,7 +79,7 @@ export class RTorrentClient {
       "d.timestamp.started=",
       "d.timestamp.finished=",
       "d.tracker_size=",
-      "d.custom=tm_loaded=",
+      "d.custom=tm_loaded",
     ])) as unknown[][];
 
     const torrents = result.map((row) => ({
